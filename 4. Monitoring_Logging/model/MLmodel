@@ -1,0 +1,33 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.19.0
+model_size_bytes: 6647633
+model_uuid: e068ba7d61994dc4a4eabe385e039479
+run_id: 14d3056e22fe4b94bdf589b3010bf455
+signature:
+  inputs: '[{"type": "long", "name": "Pclass", "required": true}, {"type": "long",
+    "name": "Sex", "required": true}, {"type": "double", "name": "Age", "required":
+    true}, {"type": "double", "name": "SibSp", "required": true}, {"type": "double",
+    "name": "Parch", "required": true}, {"type": "double", "name": "Fare", "required":
+    true}, {"type": "double", "name": "FamilySize", "required": true}, {"type": "long",
+    "name": "IsAlone", "required": true}, {"type": "long", "name": "Embarked_Q", "required":
+    true}, {"type": "long", "name": "Embarked_S", "required": true}, {"type": "long",
+    "name": "Title_Miss", "required": true}, {"type": "long", "name": "Title_Mr",
+    "required": true}, {"type": "long", "name": "Title_Mrs", "required": true}, {"type":
+    "long", "name": "Title_Rare", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+utc_time_created: '2026-05-31 02:12:46.462315'

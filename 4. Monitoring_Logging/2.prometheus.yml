@@ -1,0 +1,14 @@
+global:
+  scrape_interval: 5s # Seberapa sering Prometheus mengambil metrik.
+  evaluation_interval: 5s # Seberapa sering rule alerting dievaluasi.
+
+scrape_configs:
+  # Job untuk men-scrape exporter custom (model serving).
+  - job_name: "model_serving_exporter"
+    static_configs:
+      - targets: ["localhost:8000"]
+
+  # Job untuk memantau Prometheus itu sendiri.
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
